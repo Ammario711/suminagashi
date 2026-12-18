@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no" />
+  <meta name="theme-color" content="#e9dfc9" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="Suminagashi" />
+  <meta name="description" content="A touch-first ink-marbling tray. Tap to drop ink, drag to swirl, then lift a print." />
+  <title>Suminagashi · an ink-marbling tray</title>
+  <link rel="icon" href="icon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="icon.svg" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="stage" aria-label="Marbling tray. Tap to drop ink, drag to swirl it."></canvas>
+
+  <header class="top">
+    <div class="brand"><img src="icon.svg" alt="" width="26" height="26" /><span>Suminagashi</span><span class="brand-jp" lang="ja">墨流し</span></div>
+  </header>
+
+  <p id="hint" class="hint">Tap the water to drop ink · drag to swirl</p>
+
+  <section class="panel" aria-label="Marbling controls">
+    <div class="inks" role="radiogroup" aria-label="Ink colour">
+      <div id="swatches" class="swatches"></div>
+      <button id="btn-size" class="size" aria-label="Drop size"><span id="size-dot" class="size-dot"></span><span id="size-label">M</span></button>
+    </div>
+    <div class="buttons">
+      <button id="btn-undo" class="btn" aria-label="Undo last action">Undo</button>
+      <button id="btn-comb" class="btn" aria-label="Comb: drag a rake across the tray">Comb</button>
+      <button id="btn-pattern" class="btn" aria-label="Lay down an inspiration pattern">Pattern</button>
+      <button id="btn-clear" class="btn" aria-label="Clear the water">Clear</button>
+      <button id="btn-lift" class="btn accent" aria-label="Lift a print">Lift print</button>
+    </div>
+  </section>
+
+  <div id="toast" class="toast" role="status"></div>
+  <script type="module" src="src/app.js"></script>
+</body>
+</html>

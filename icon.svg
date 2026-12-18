@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="wood" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4a3424"/>
+      <stop offset="1" stop-color="#2c1e14"/>
+    </linearGradient>
+    <radialGradient id="paper" cx="45%" cy="38%" r="70%">
+      <stop offset="0" stop-color="#f5eeda"/>
+      <stop offset="1" stop-color="#e2d4b6"/>
+    </radialGradient>
+    <clipPath id="water"><rect x="6" y="6" width="52" height="52" rx="7"/></clipPath>
+  </defs>
+  <rect width="64" height="64" rx="15" fill="url(#wood)"/>
+  <rect x="6" y="6" width="52" height="52" rx="7" fill="url(#paper)"/>
+  <g clip-path="url(#water)">
+    <!-- outer indigo drop pulled into a swirl -->
+    <path d="M15 40 C11 26 22 14 35 15 C48 16 55 27 50 38 C46 47 34 52 25 47 C18 43 18 34 24 30 C30 26 38 29 38 35 C38 40 32 42 29 39"
+      fill="none" stroke="#24406e" stroke-width="6.2" stroke-linecap="round"/>
+    <!-- shell-white band -->
+    <path d="M19.5 39 C17 28 25 19.5 35 20.5 C45 21.5 50 29 46.5 37 C43.5 43.5 34.5 46.5 28 43"
+      fill="none" stroke="#f5f0e3" stroke-width="3" stroke-linecap="round"/>
+    <!-- vermilion band -->
+    <path d="M23.5 38.5 C22.5 31 27.5 25 34.5 25.5 C41 26 44 31 41.8 36 C40 40 34.5 41.5 31 39.6"
+      fill="none" stroke="#c2452d" stroke-width="3.2" stroke-linecap="round"/>
+    <!-- ochre centre -->
+    <path d="M28 37.5 C27.5 33.5 30.5 30.5 34 31 C37 31.4 38.2 34 36.8 36.2" fill="none" stroke="#d29a36" stroke-width="2.8" stroke-linecap="round"/>
+    <circle cx="33.3" cy="34.6" r="1.7" fill="#23201e"/>
+    <!-- small drops floating nearby -->
+    <circle cx="15.5" cy="17" r="3.2" fill="#c2452d"/>
+    <circle cx="49" cy="49" r="2.6" fill="#4f7a5a"/>
+  </g>
+  <rect x="6" y="6" width="52" height="52" rx="7" fill="none" stroke="#1d130c" stroke-opacity="0.35" stroke-width="1"/>
+</svg>

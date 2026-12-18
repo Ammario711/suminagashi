@@ -1,0 +1,12 @@
+{
+  "name": "suminagashi",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "A touch-first Japanese ink-marbling tray. Tap to drop ink, drag to swirl, lift a print. Zero dependencies, built for iPhone first.",
+  "scripts": {
+    "test": "node --test",
+    "start": "python3 -m http.server 8080"
+  },
+  "license": "MIT"
+}
